@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Odonto Excellence Ubatuba | Clínica Odontológica</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f5f5f5; /* branco suave */
+      color: #111111; /* preto da logo */
+    }
+    a { text-decoration: none; }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #ffffff, #f5f5f5);
+      padding: 40px;
+    }
+
+    .hero {
+      max-width: 1100px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero h1 { font-size: 3rem; margin-bottom: 15px; }
+    .hero p { font-size: 1.1rem; margin-bottom: 30px; color: #4b5563; }
+
+    .btn {
+      background: #e30613; /* vermelho da logo */
+      color: #ffffff;
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: transform .3s, box-shadow .3s;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(227,6,19,.35);
+    }
+
+    .hero-img {
+      width: 100%;
+      height: 380px;
+      border-radius: 24px;
+      background: url('foto-clinica-hero.jpg') center/cover no-repeat;
+      border: 3px solid #e30613; /* destaque vermelho */
+      box-shadow: 0 20px 40px rgba(0,0,0,.15);
+    }
+
+    section { padding: 80px 20px; }
+
+    .container { max-width: 1100px; margin: auto; }
+
+    h2 { text-align: center; font-size: 2.3rem; margin-bottom: 60px; }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,.08);
+      transition: transform .3s;
+      border-top: 4px solid #e30613;
+    }
+
+    .card:hover { transform: translateY(-8px); }
+
+    .card h3 { margin-bottom: 15px; }
+    .card p { font-size: .95rem; color: #6b7280; }
+
+    .diferenciais {
+      background: #111111; /* preto da logo */
+      color: #ffffff;
+    }
+
+    .items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    footer {
+      background: #111111;
+      color: #ffffff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    footer p { opacity: .8; }
+
+    @media (max-width: 768px) {
+      .hero { grid-template-columns: 1fr; text-align: center; }
+      .hero-img { height: 250px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <div class="hero">
+      <div data-aos="fade-right">
+        <h1>Odonto Excellence Ubatuba</h1>
+        <p>Transformando sorrisos <br>Clínica odontológica completa em Ubatuba</p>
+        <a href="https://wa.me/551238327227" target="_blank" class="btn">Agende sua avaliação</a>
+      </div>
+      <div class="hero-img" data-aos="zoom-in">
+        <img src="assets/327942715_169443169152337_8342540676211227403_n.jpg" class="hero-img" alt="">
+      </div>
+    </div>
+  </header>
+
+  <!-- SERVIÇOS -->
+  <section>
+    <div class="container">
+      <h2 data-aos="fade-up">Nossos Serviços</h2>
+      <div class="services">
+        <div class="card" data-aos="fade-up">
+          <h3>Clínica Geral</h3>
+          <p>Atendimento completo para toda a família, com foco em prevenção e saúde bucal.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+          <h3>Aparelhos Ortodônticos</h3>
+          <p>Tratamentos ortodônticos modernos para alinhar seu sorriso com conforto e eficiência.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="200">
+          <h3>Estética Dental</h3>
+          <p>Clareamento, facetas e procedimentos estéticos para realçar seu sorriso.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="diferenciais">
+    <div class="container">
+      <h2 data-aos="fade-up">Diferenciais</h2>
+      <div class="items">
+        <div class="card" data-aos="fade-right">
+          <h3>Atendimento Humanizado</h3>
+          <p>Respeito, empatia e cuidado em cada consulta, priorizando seu conforto.</p>
+        </div>
+        <div class="card" data-aos="fade-up">
+          <h3>Tecnologia Moderna</h3>
+          <p>Equipamentos atualizados e técnicas modernas para resultados seguros.</p>
+        </div>
+        <div class="card" data-aos="fade-left">
+          <h3>Horários Flexíveis</h3>
+          <p>Facilidade para agendar consultas de acordo com sua rotina.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section>
+    <div class="container">
+      <h2 data-aos="fade-up">O que nossos pacientes dizem</h2>
+      <div class="services">
+        <div class="card" data-aos="fade-up">
+          <p>"Atendimento incrível! A Dra. Camila me deixou muito segura durante todo o tratamento."</p>
+          <strong>— Paciente Odonto Excellence Ubatuba</strong>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+          <p>"Consultório moderno, atendimento humanizado e excelente resultado."</p>
+          <strong>— Paciente Odonto Excellence Ubatuba</strong>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="200">
+          <p>"Sempre tive medo de dentista, mas aqui me senti totalmente à vontade."</p>
+          <strong>— Paciente Odonto Excellence Ubatuba</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato">
+    <div class="container" style="text-align:center">
+      <h2 data-aos="fade-up">Agende sua avaliação</h2>
+      <p data-aos="fade-up" style="margin-bottom:30px">📍 Rua Cacique Cunhambebe, 736 – Ubatuba/SP<br>📞 (12) 3832-7227</p>
+      <a href="https://wa.me/551238327227" target="_blank" class="btn" data-aos="zoom-in">Chamar no WhatsApp</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 • Odonto Excellence Ubatuba • Todos os direitos reservados</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 900, once: true });
+  </script>
+</body>
+</html>
